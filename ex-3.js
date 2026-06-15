@@ -374,4 +374,10 @@ const bills = [
 ];
 
 // Start coding here
-const billMembers;
+function allMembers (members){
+    console.log(members)
+    let listMember = members.filter((list)=> list.member !== null)
+                            .map((list)=> list.member.name)
+    console.log(listMember)
+}
+const billMembers = allMembers(bills);

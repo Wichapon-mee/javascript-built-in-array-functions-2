@@ -374,5 +374,13 @@ const bills = [
 ];
 
 // Start coding here
+let totalPaidByLocation = bills.reduce((acc,cur) => {
+    if (acc[cur.location]){
+        acc[cur.location] += cur.total;
+    }else{
+        acc[cur.location] = cur.total;
+    }
+    return acc;
+},{});
+console.log("totalPaidByLocation",totalPaidByLocation);
 
-const totalPaidByLocation;

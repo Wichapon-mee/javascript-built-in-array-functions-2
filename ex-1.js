@@ -374,3 +374,10 @@ const bills = [
 ];
 
 // Start coding here
+function  totalBillPayment(payment){
+    let totalpayment = payment.reduce((arr,cur) => arr + cur.total,0);
+    return totalpayment ;
+}
+console.log(`Total bill transaction is ${totalBillPayment(bills)}`)
+
+

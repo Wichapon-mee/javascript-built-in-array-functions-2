@@ -374,5 +374,8 @@ const bills = [
 ];
 
 // Start coding here
-
-const newBills;
+function findOrder (members){
+   let order = members.filter((bill) => bill.member !== null)
+   console.log(order)
+}
+const newBills = findOrder(bills);
