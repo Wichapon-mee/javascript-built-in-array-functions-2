@@ -374,5 +374,12 @@ const bills = [
 ];
 
 // Start coding here
+// ใช้ .filter()
 
-const newBills;
+const newBills = function(bills) {
+  return bills.filter((arr) => {
+    return arr.member !== null;
+  })
+};
+
+console.log(newBills(bills));

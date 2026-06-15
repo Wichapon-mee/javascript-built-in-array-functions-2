@@ -2,6 +2,18 @@ const carCollection = ["toyota", "fiat", "honda", "bmw"];
 
 function updateCarCollection(carBrand) {
   // Start coding here
+  let carBrands = carCollection.includes(carBrand);
+
+  if (carBrands === true) {
+    let index = carCollection.indexOf(carBrand);
+    let indexPlusOne = index + 1;
+    return `${carBrand} already exists in position ${indexPlusOne} of the car collection.`
+  }
+  else {
+    carCollection.push(carBrand);
+    let finishedString = carCollection.join(", ");
+    return `New car collection is: ${finishedString}.`
+  }
 }
 
 //ผลลัพธ์ที่ควรได้จาก Example case

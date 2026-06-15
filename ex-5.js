@@ -2,6 +2,14 @@ let crimeRecordNames = ["Theodora Milenko", "Tinashe Benigno", "Mahalia Priyanka
 
 function searchCrimeRecord(name) {
   // Start coding here
+  let hasRecord = crimeRecordNames.includes(name);
+
+  if (hasRecord === true) {
+    return `${name} has a crime record!!!`
+  }
+  else {
+    return `${name} has no crime record.`
+  }
 }
 
 //ผลลัพธ์ที่ควรได้จาก Example case

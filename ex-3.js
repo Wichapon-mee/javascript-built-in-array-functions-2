@@ -374,4 +374,18 @@ const bills = [
 ];
 
 // Start coding here
-const billMembers;
+const billMembers = function(bills) {
+  let filterNotNull = bills.filter((arr) => {
+    return arr.member !== null;
+  })
+
+  let allNameMember = filterNotNull.map((arr) => {
+    return arr.member.name;
+  })
+  return allNameMember;
+};
+
+console.log(billMembers(bills));
+
+
+

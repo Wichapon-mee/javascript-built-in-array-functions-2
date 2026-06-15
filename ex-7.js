@@ -1,5 +1,7 @@
 function isPalindrome(string) {
   // Start coding here
+  let reveredString = string.split("").reverse().join("");
+  return string === reveredString;
 }
 
 //Example case
