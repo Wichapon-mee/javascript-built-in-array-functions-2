@@ -375,4 +375,15 @@ const bills = [
 
 // Start coding here
 
-const totalPaidByLocation;
+
+const totalPaidByLocation = bills.reduce((acc,currentBill)=>{
+    if(acc[currentBill.location]){
+        acc[currentBill.location] += currentBill.total
+
+    }else{
+        acc[currentBill.location] = currentBill.total
+    }
+    return acc
+},{})
+
+console.log("total paid by location",totalPaidByLocation)

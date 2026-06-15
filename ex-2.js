@@ -375,4 +375,10 @@ const bills = [
 
 // Start coding here
 
-const newBills;
+const checkMember = bills.filter((bill) =>{
+  if(bill.member !== null){
+    return bill
+  }
+})
+
+console.log(checkMember)
